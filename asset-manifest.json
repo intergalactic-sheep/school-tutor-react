@@ -1,0 +1,39 @@
+{
+  "files": {
+    "main.css": "/school-tutor-react/static/css/main.7bb2bf07.css",
+    "main.js": "/school-tutor-react/static/js/main.94e2656f.js",
+    "static/media/PlayfairDisplay.ttf": "/school-tutor-react/static/media/PlayfairDisplay.7a2cfeef1dc7ec01b74a.ttf",
+    "static/media/PlayfairDisplay-Italic.ttf": "/school-tutor-react/static/media/PlayfairDisplay-Italic.1dfa43b8b8d2d1ecef53.ttf",
+    "static/media/Montserrat-Light.ttf": "/school-tutor-react/static/media/Montserrat-Light.34270926ef09970234f5.ttf",
+    "static/media/playfair-display-semi-bold.ttf": "/school-tutor-react/static/media/playfair-display-semi-bold.bc49920a0c8af2859290.ttf",
+    "static/media/offer-photo.jpg": "/school-tutor-react/static/media/offer-photo.121c915b44d90069c26b.jpg",
+    "static/media/about-photo.jpg": "/school-tutor-react/static/media/about-photo.7b07e7344b5d90dc6d47.jpg",
+    "static/media/review-7.jpg": "/school-tutor-react/static/media/review-7.3ea073a100cc6b1048af.jpg",
+    "static/media/review-4.jpg": "/school-tutor-react/static/media/review-4.660960408fa2394dd58d.jpg",
+    "static/media/Montserrat-Bold.woff": "/school-tutor-react/static/media/Montserrat-Bold.180ba33d8de7dcfe80a0.woff",
+    "static/media/Montserrat-Regular.woff": "/school-tutor-react/static/media/Montserrat-Regular.3db65dc4b858f0fed4fb.woff",
+    "static/media/review-2.jpg": "/school-tutor-react/static/media/review-2.f51ebbf4edec28a74256.jpg",
+    "static/media/review-6.jpg": "/school-tutor-react/static/media/review-6.dd756cf33e88b2f97013.jpg",
+    "static/media/review-1.jpg": "/school-tutor-react/static/media/review-1.d046fb3c41fb562a942f.jpg",
+    "static/media/review-3.jpg": "/school-tutor-react/static/media/review-3.f186b5dcdf2c690b8e34.jpg",
+    "static/media/review-5.jpg": "/school-tutor-react/static/media/review-5.0d3e78c7f9343dd46397.jpg",
+    "static/media/whatsupp.svg": "/school-tutor-react/static/media/whatsupp.534664f5830e127e30c8.svg",
+    "static/media/phone.svg": "/school-tutor-react/static/media/phone.f0794056108b91c448e1.svg",
+    "static/media/telegram.svg": "/school-tutor-react/static/media/telegram.556190c17bd500b8840b.svg",
+    "static/media/feather.svg": "/school-tutor-react/static/media/feather.a4e9c0b2de2f9d6d7947.svg",
+    "index.html": "/school-tutor-react/index.html",
+    "static/media/mail.svg": "/school-tutor-react/static/media/mail.aa9b1fb460d1937c7215.svg",
+    "static/media/arrow-right.svg": "/school-tutor-react/static/media/arrow-right.850777d88edc3d000f53.svg",
+    "static/media/arrow-prev.svg": "/school-tutor-react/static/media/arrow-prev.34318e01bdc8d350d08e.svg",
+    "static/media/arrow-next.svg": "/school-tutor-react/static/media/arrow-next.c6a4c0d9bd1c33684544.svg",
+    "static/media/watch.svg": "/school-tutor-react/static/media/watch.85e2e90986ae3a7afaae.svg",
+    "static/media/list-bullet.svg": "/school-tutor-react/static/media/list-bullet.3f80663ae4ba02633faf.svg",
+    "static/media/list-bullet-small.svg": "/school-tutor-react/static/media/list-bullet-small.9999c6fa2ddf1eec0578.svg",
+    "main.7bb2bf07.css.map": "/school-tutor-react/static/css/main.7bb2bf07.css.map",
+    "main.94e2656f.js.map": "/school-tutor-react/static/js/main.94e2656f.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.7bb2bf07.css",
+    "static/js/main.94e2656f.js"
+  ]
+}
